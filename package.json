@@ -66,7 +66,7 @@
     "@types/three": "^0.180.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
-    "repomix": "^1.16.1",
+    "repomix": "^1.20.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
